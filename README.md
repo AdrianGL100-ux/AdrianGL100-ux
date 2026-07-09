@@ -1,16 +1,20 @@
 ## Hi there 👋
 
-<!--
-**AdrianGL100-ux/AdrianGL100-ux** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# 👋 Hola, soy AdrianGL
 
-Here are some ideas to get you started:
+🎓 Estudiante de Ingeniería Informática  
+🗄️ Interesado en Bases de Datos, SQL Server, Backend y desarrollo web  
+🚀 Actualmente practicando SQL, Python, Java y proyectos con bases de datos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tecnologías
+- SQL / SQL Server / MySQL
+- Python
+- Java
+- HTML / CSS / JavaScript
+- Git y GitHub
+
+## 📌 Proyectos destacados
+- Ejercicios SQL
+- CRUD con base de datos
+- API REST conectada a base de datos
+- Portfolio web personal
