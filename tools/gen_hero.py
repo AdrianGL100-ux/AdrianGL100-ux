@@ -157,6 +157,16 @@ def lerp_col(a, b, k):
     b = [int(b[i:i+2], 16) for i in (1, 3, 5)]
     return "#" + "".join(f"{round(x + (y - x) * k):02x}" for x, y in zip(a, b))
 
+ghost = []
+for (x, y, z) in cubes:
+    if z != 0:
+        continue
+    pts = [P(x, y, 0), P(x+1, y, 0), P(x+1, y+1, 0), P(x, y+1, 0)]
+    d = "M" + " L".join(f"{px:.1f} {py:.1f}" for px, py in pts) + " Z"
+    ghost.append(f'<path d="{d}"/>')
+els.append('<g class="ghost">' + "".join(ghost) + '</g>')
+els.append(f'<text x="{(P(0,0,0)[0]+P(max(c[0] for c in cubes)+1,0,0)[0])/2+8:.1f}" y="{P(0,0,0)[1]+48:.1f}" text-anchor="middle" class="mono waiting">awaiting build…</text>')
+
 build_start = type_end + 0.25
 per = 2.6 / max(1, len(cubes))
 max_x = max(c[0] for c in cubes)
@@ -196,6 +206,10 @@ css.append(f'''
 .ok {{ fill:#5cf2a6; animation: ok {T}s infinite; }}
 .sbar {{ animation: sbar {T}s infinite; }}
 .caption {{ animation: cap {T}s infinite; }}
+@keyframes wait {{ 0%,{pct(build_start+2.6)} {{ opacity:1; }} {pct(build_start+2.8)},{pct(T-0.3)} {{ opacity:0; }} 100% {{ opacity:1; }} }}
+@keyframes ghost {{ 0%,{pct(build_start)} {{ opacity:1; }} {pct(build_start+1.5)},{pct(T-0.3)} {{ opacity:0; }} 100% {{ opacity:1; }} }}
+.waiting {{ animation: wait {T}s infinite; }}
+.ghost {{ animation: ghost {T}s infinite; }}
 ''')
 
 style = """
@@ -206,6 +220,8 @@ style = """
 .code { font-size: 14px; }
 .st { font-size: 12px; }
 .caption { font-size: 13px; fill: #9d8cff; letter-spacing: 3px; }
+.ghost path { fill: #9d8cff; fill-opacity: 0.05; stroke: #9d8cff; stroke-opacity: 0.35; stroke-width: 1; stroke-dasharray: 3 3; }
+.waiting { font-size: 13px; fill: #5c6890; letter-spacing: 3px; }
 .vox path { stroke: #e9e4ff; stroke-width: 1; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; fill-opacity: 0; }
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } .vox path { stroke-dashoffset: 0; fill-opacity: 1; } }
 """ + "\n".join(css)
