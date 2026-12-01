@@ -1,14 +1,27 @@
+<p align="center">
+  <img src="./assets/hero.svg" alt="Adrián García: código que se compila en producto" width="100%" />
+</p>
+
 <div align="center">
 
-# 👋 Hola, soy Adrian
+# 👋 Hola, soy Adrián
 
-🎓 Estudiante de Ingeniería Informática
-🗄️ Interesado en Bases de Datos, SQL Server, Backend y desarrollo web
+🎓 Estudiante de Ingeniería Informática<br/>
+🗄️ Interesado en Bases de Datos, SQL Server, Backend y desarrollo web<br/>
 🚀 Actualmente practicando SQL, Python, Java y proyectos con bases de datos
+
+<a href="https://adriangl100-ux.github.io/AdrianGarcia.github.io/"><img src="https://img.shields.io/badge/portfolio-visitar-9d8cff?style=for-the-badge&labelColor=0b0d1f" alt="Portfolio"/></a>
 
 </div>
 
-<br>
+```ts
+const adrian = {
+  focus:    ['bases de datos', 'backend', 'desarrollo web'],
+  learning: ['SQL Server', 'APIs REST', 'Kotlin'],
+  side:     'mods y videojuegos',
+  now:      'Ingeniería Informática',
+};
+```
 
 ## 🛠️ Tecnologías
 
@@ -18,6 +31,7 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -34,7 +48,7 @@
 - 🗃️ **Ejercicios SQL** — práctica de consultas y diseño de bases de datos.
 - 🔄 **CRUD con base de datos** — operaciones básicas (crear, leer, actualizar, borrar) contra una base de datos.
 - 🌐 **API REST conectada a base de datos** — backend que expone datos de una base de datos vía API.
-- 💼 **Portfolio web personal** — presentación de mis proyectos en formato web.
+- 💼 **[Portfolio web personal](https://adriangl100-ux.github.io/AdrianGarcia.github.io/)** — presentación de mis proyectos en formato web.
 
 ## 📊 Estadísticas
 
@@ -44,5 +58,12 @@
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdrianGL100-ux&layout=compact&theme=tokyonight&hide_border=true" alt="Lenguajes más usados" />
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=AdrianGL100-ux&theme=tokyonight&hide_border=true" alt="Racha de contribuciones" />
+
+<br/><br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AdrianGL100-ux/AdrianGL100-ux/output/github-snake-dark.svg" />
+  <img alt="Serpiente comiéndose mis contribuciones" src="https://raw.githubusercontent.com/AdrianGL100-ux/AdrianGL100-ux/output/github-snake.svg" />
+</picture>
 
 </div>
